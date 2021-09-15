@@ -17,9 +17,13 @@ The **CodeSpells Launcher** can be run automatically after installation (and/or 
 
 The **CodeSpells Launcher Logic** currently runs a GUI (implement in Racket) and prompts the user to download the latest version of the [**CodeSpells World**](./CodeSpells-World) if they haven't already (i.e. if it is the user's first time running the launcher, or if we have released a new version of the **CodeSpells World**).  After downloading, the launcher displays a button for the user to run the world.
 
-Now, in the **CodeSpells World**, the game "CodeSpells: The Nexus" resumes with Level 3.  
+Now, in the **CodeSpells World**, the game "CodeSpells: The Nexus" resumes with Level 3.  The user now possesses a single world that combines:
 
+* the **React UI**, an embedded browser overlaid on the world, pointing to https://nexus.codespells.org/#/level3, 
+* the [**Racket Eval Bridge**](./Racket-Eval-Bridge), a stand-alone Racket environment that listens on a websocket for code sent from the **Racket UI** and which can Unreal.js code to the **Unreal World** via a TCP connection (the **Racket Eval Bridge** runs a TCP server that the **Unreal World** connects to).
+* the [**Unreal World**](./Unreal-World), a game built in Unreal containing an embedded browser (for displaying the **React UI**) and a TCP client (for connecting to the **React Eval Bridge**).
 
+The user is then taken through a sequence of levels built atop the aforementioned architecture.  These levels in "CodeSpells: The Nexus" are intended to be fun and educational, and also to showcase the kind of code-embedded experience that can be built with the CodeSpells framework (authoring tools).
 
 
 
