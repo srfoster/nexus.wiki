@@ -1,5 +1,13 @@
 
+# Overview
 
+The Nexus is a game written atop the CodeSpells Framework (authoring tools).  It showcases what can be done when you combine:
+
+* **React** A state of the art UI engine.
+* **Racket** A state of the art language engine.
+* **Unreal** A state of the art game engine.
+
+The basic user story begins at https://nexus.codespells.org, where they may begin the game called "CodeSpells: The Nexus."  This site is built in React 
 
 
 
