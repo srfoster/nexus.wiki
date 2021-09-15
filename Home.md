@@ -11,7 +11,9 @@ The basic user story begins at https://nexus.codespells.org, where they may begi
 
 The **React UI** can talk to a backend server for the purposes of authentication and storing spells (code) for users.  This backend is called the [**React UI Node.js Backend**](./React-UI-Node-js-Backend).  When the user begins the game, they are encouraged to make an account on the backend; however, this is not required.
 
-After the user finishes Levels 1 and 2 (served by the **React UI**), they are presented with a link to download the [**CodeSpells.exe Launcher Installer**](./CodeSpells-exe-Launcher-Installer) -- which is a cryptographically signed .exe file that installs the [**CodeSpells Launcher**](./CodeSpells-Launcher).  
+After the user finishes Levels 1 and 2 (served by the **React UI**), they are presented with a link to download the [**CodeSpells.exe Launcher Installer**](./CodeSpells-exe-Launcher-Installer) -- which is an .exe file cryptographically signed (by "ThoughtSTEM, LLC").  When run, it takes the user through a classic Windows installation process and installs the [**CodeSpells Launcher**](./CodeSpells-Launcher). 
+
+The **CodeSpells Launcher** can be run automatically after installation (and/or later from a Desktop shortcut, and/or from the list of installed programs).  Because cryptographically signed .exe files are annoying to make, this launcher is an *extremely* lightweight program that fetches what to do next from the internet (though the user does not see this).  The fetched logic is called the [**CodeSpells Launcher Logic**](./CodeSpells-Launcher-Logic).  
 
 
 
