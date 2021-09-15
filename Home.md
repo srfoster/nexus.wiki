@@ -15,7 +15,9 @@ After the user finishes Levels 1 and 2 (served by the **React UI**), they are pr
 
 The **CodeSpells Launcher** can be run automatically after installation (and/or later from a Desktop shortcut, and/or from the list of installed programs).  Because cryptographically signed .exe files are annoying to make, this launcher is an *extremely* lightweight program that fetches what to do next from the internet (though the user does not see this).  The fetched logic is called the [**CodeSpells Launcher Logic**](./CodeSpells-Launcher-Logic).  
 
+The **CodeSpells Launcher Logic** currently runs a GUI (implement in Racket) and prompts the user to download the latest version of the [**CodeSpells World**](./CodeSpells-World) if they haven't already (i.e. if it is the user's first time running the launcher, or if we have released a new version of the **CodeSpells World**).  After downloading, the launcher displays a button for the user to run the world.
 
+Now, in the **CodeSpells World**, the game "CodeSpells: The Nexus" resumes with Level 3.  
 
 
 
