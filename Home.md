@@ -7,7 +7,13 @@ The Nexus is a game written atop the CodeSpells Framework (authoring tools).  It
 * **Racket** A state of the art language engine.
 * **Unreal** A state of the art game engine.
 
-The basic user story begins at https://nexus.codespells.org, where they may begin the game called "CodeSpells: The Nexus."  This site is built in React 
+The basic user story begins at https://nexus.codespells.org, where they may begin the game called "CodeSpells: The Nexus."  This site is built in React and is called the [**React UI**](./React-UI).  Note that this is also the UI that gets rendered atop the Unreal 3D world.  However, the user story begins on the web (where most users are) not in a 3D world.
+
+The **React UI** can talk to a backend server for the purposes of authentication and storing spells (code) for users.  This backend is called the [**React UI Node.js Backend**](./React-UI-Node-js-Backend).  When the user begins the game, they are encouraged to make an account on the backend; however, this is not required.
+
+After the user finishes Levels 1 and 2 (served by the **React UI**), they are presented with a link to download the [**CodeSpells.exe Launcher Installer**](./CodeSpells-exe-Launcher-Installer) -- which is a cryptographically signed .exe file that installs the [**CodeSpells Launcher**](./CodeSpells-Launcher).  
+
+
 
 
 
