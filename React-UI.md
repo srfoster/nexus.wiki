@@ -19,7 +19,7 @@ docker-compose -f stack.yml up
 Now you should be able to edit files in `nexus/frontend/`.  Reloading should be automatic. See localhost:3000.
 
 ## Running tests:
-
+Note: unclear whether tests currently work. Needs testing. :) (9/16/2021)
 ```
 docker exec -it backend npm run test
 docker exec -it frontend npm run test
