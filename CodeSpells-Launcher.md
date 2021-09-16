@@ -1,0 +1,1 @@
+The Launcher gets installed from the [Launcher Installer](https://github.com/srfoster/nexus/wiki/CodeSpells-exe-Launcher-Installer) and really just fetches its logic from the [Launcher Logic](https://github.com/srfoster/nexus/wiki/CodeSpells-Launcher-Logic). The Launcher itself shouldn't really be devved on, as mentioned in the Launcher Installer page. 
