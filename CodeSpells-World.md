@@ -9,8 +9,13 @@ In general, development involves creating Unreal levels/blueprints. Also, the Ra
 
 # Production
 
-Remember to switch the embedded browser to a non-localhost URL (e.g. https://nexus.codespells.org). Package the project in Unreal (e.g. File -> Package for Windows). 
-
-This produces a folder called `WindowsNoEditor`, which should now be renamed to `X.Y-world` (where X&Y are the major and minor versions of this release.) Move `X.Y-world` into your local clone of this repository: `nexus/nexus-client/World`. Rename the exe file in `X.Y-world` to `main.exe`. Open up `main.rkt` and make sure the Version number matches your new release. Delete the webcache folder inside the world folder (`X.Y-world/PROJ_NAME/Saved/webcache`). Run `raco exe --gui main.rkt` and `raco distribute X.Y main.exe`. [7Zip](https://www.7-zip.org/) the resulting `X.Y` folder. Upload `X.Y.7z` to AWS S3 at `s3://codespells-org/Nexus/Versions/`. 
+1. Remember to switch the embedded browser to a non-localhost URL (e.g. https://nexus.codespells.org). 
+2. Package the project in Unreal (e.g. File -> Package for Windows). This produces a folder called `WindowsNoEditor`, which should now be renamed to `X.Y-world` (where X&Y are the major and minor versions of this release.) 
+3. Move `X.Y-world` into your local clone of this repository: `nexus/nexus-client/World`. Rename the exe file in `X.Y-world` to `main.exe`. 
+4. Open up `main.rkt` and make sure the Version number matches your new release. 
+5. Delete the webcache folder inside the world folder (`X.Y-world/PROJ_NAME/Saved/webcache`). 
+6. Run `raco exe --gui main.rkt` and `raco distribute X.Y main.exe`. 
+7. [7Zip](https://www.7-zip.org/) the resulting `X.Y` folder. 
+8. Upload `X.Y.7z` to AWS S3 at `s3://codespells-org/Nexus/Versions/`. 
 
 To make a new version of the build live, you need to update the latest-version file on S3. This is located at: `s3://codespells-org/Nexus/Versions/latest-version`. This will force all CodeSpells installations to fetch this latest version on the next run.  
