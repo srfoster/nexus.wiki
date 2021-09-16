@@ -1,4 +1,4 @@
-The Launcher Logic is fetched from AWS S3 (`what-to-do-next.rkt`) and evaluated by the CodeSpells Launcher. It checks to see if the user has the latest version of CodeSpells, and it allows the user to launch the CodeSpells game. In the future, it may assist the user in managing multiple CodeSpells Worlds or versions. 
+The Launcher Logic is fetched from AWS S3 (`what-to-do-next.rkt`) and evaluated by the CodeSpells Launcher. It checks to see if the user has the latest version of CodeSpells, and it allows the user to launch the CodeSpells game. In the future, it may assist the user in managing multiple [CodeSpells Worlds](https://github.com/srfoster/nexus/wiki/CodeSpells-World) or versions. 
 
 # Development
 
