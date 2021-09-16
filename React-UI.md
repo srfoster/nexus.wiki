@@ -8,7 +8,7 @@ cd nexus
 docker-compose -f stack.yml build
 ```
 
-This docker-compose command runs the frontend, [backend](https://github.com/srfoster/nexus/wiki/React-UI-Node-js-Backend), and the [Racket Bridge](https://github.com/srfoster/nexus/wiki/Racket-Bridge) Docker containers. 
+This `docker-compose` command runs the frontend, [backend](https://github.com/srfoster/nexus/wiki/React-UI-Node-js-Backend), and the [Racket Bridge](https://github.com/srfoster/nexus/wiki/Racket-Bridge) Docker containers. 
 
 ## Development:
 
