@@ -48,4 +48,5 @@ Some resources are local (i.e. run on the user's computer).  Here's how you depl
   5. Run `raco exe main.rkt` to create an executable.
   6. Run `raco distribute NAME-OF-FOLDER main.exe` to create a Racket-bundled distribution folder for the world.
   7. Use 7zip to create a .7zip of the distribution folder. Most CodeSpells Worlds are hosted on our AWS in `s3://codespells-org/Nexus/Versions/`.
+
 If you are releasing a new world that should replace the "latest version" for the Installer. Then update the file at `https://codespells-org.s3.amazonaws.com/Nexus/Versions/latest-version` to ensure that the **Installer Logic** detects a new version and fetches/unzips it. 
